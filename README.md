@@ -1,6 +1,6 @@
 # ¡Hola! 👋 Soy cMc292
 
-**Carlos Manuel Cabreja Fernandez** — aficionado a la ingeniería inversa y a los ports nativos de juegos de PS3 a PC
+**Carlos Manuel C.f** — aficionado a la ingeniería inversa y a los ports nativos de juegos de PS3 a PC
 por **recompilación estática**.
 
 ## Proyectos
